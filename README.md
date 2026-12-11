@@ -35,7 +35,6 @@ The database contains the following tables:
 ```text
 PRESIDENT-SQL-Portfolio/
 ├── README.md
-├── Database/
 ├── Queries/
 │   ├── 01_basic_queries.sql
 │   ├── 02_filtering_sorting.sql
